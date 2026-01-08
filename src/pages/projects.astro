@@ -1,0 +1,33 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+
+const projects = [
+  {
+    title: "Project One",
+    description: "One or two sentences describing the project.",
+    tech: ["Tech1", "Tech2"],
+    href: "https://github.com/YOUR_USERNAME/project-one",
+  },
+  {
+    title: "Project Two",
+    description: "Another project description goes here.",
+    tech: ["TechA", "TechB"],
+    href: "https://github.com/YOUR_USERNAME/project-two",
+  },
+];
+---
+
+<BaseLayout title="Projects | Website 101">
+  <h1>Projects</h1>
+  <p>Replace these sample projects with your own.</p>
+
+  {projects.map((p) => (
+    <ProjectCard
+      title={p.title}
+      description={p.description}
+      tech={p.tech}
+      href={p.href}
+    />
+  ))}
+</BaseLayout>

@@ -1,0 +1,22 @@
+---
+const { title, description, tech, href } = Astro.props;
+---
+
+<article>
+  <h3>{title}</h3>
+  <p>{description}</p>
+
+  {tech && tech.length > 0 && (
+    <p><strong>Tech:</strong> {tech.join(", ")}</p>
+  )}
+
+  {href && (
+    <p>
+      <a href={href} target="_blank" rel="noopener noreferrer">
+        View Repo
+      </a>
+    </p>
+  )}
+
+  <hr />
+</article>

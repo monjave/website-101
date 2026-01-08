@@ -1,0 +1,30 @@
+---
+const { title = "Website 101" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="/">Home</a> | <a href="/projects">Projects</a>
+      </nav>
+      <hr />
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer>
+      <hr />
+      <small>© {new Date().getFullYear()} Your Name</small>
+    </footer>
+  </body>
+</html>
